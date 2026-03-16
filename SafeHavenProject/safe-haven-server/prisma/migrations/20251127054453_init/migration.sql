@@ -1,0 +1,6 @@
+-- AlterTable
+ALTER TABLE `contact` ADD COLUMN `isEmergency` BOOLEAN NOT NULL DEFAULT false;
+
+-- AlterTable
+ALTER TABLE `safetyplan` ADD COLUMN `category` VARCHAR(191) NOT NULL DEFAULT 'General',
+    ADD COLUMN `createdAt` DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3);
